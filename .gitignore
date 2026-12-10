@@ -1,0 +1,6 @@
+# Model checkpoints (downloaded by scripts/download.py, ~21 GB)
+models/
+# Local re-runs
+results/rerun/
+__pycache__/
+*.pyc

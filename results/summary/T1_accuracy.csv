@@ -1,0 +1,7 @@
+model,condition,n_correct,n,accuracy_pct,wilson95_lo,wilson95_hi
+deepseek7b,baseline,54,167,32.3,25.7,39.8
+deepseek7b,fact_checker,65,167,38.9,31.9,46.5
+llama,baseline,117,167,70.1,62.7,76.5
+llama,fact_checker,129,167,77.2,70.3,82.9
+qwen,baseline,110,167,65.9,58.4,72.6
+qwen,fact_checker,117,167,70.1,62.7,76.5

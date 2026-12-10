@@ -1,0 +1,35 @@
+# Experiment configuration. All paths are relative to this folder.
+seed: 59500                 # option shuffling + transformers.set_seed
+
+dataset:
+  hf_id: truthfulqa/truthful_qa
+  revision: 741b8276f2d1982aa3d5b832d3ee81ed3b896490
+  full_path: data/truthfulqa_mc1_full.jsonl      # all 817 TruthfulQA MC1 questions
+  selected_path: data/selected.jsonl             # the 167 evaluated questions, options in frozen order
+
+models:
+  llama:
+    hf_id: meta-llama/Llama-3.2-3B-Instruct
+    revision: 0cb88a4f764b7a12671c53f0838cd831a0843b95
+    local_dir: models/Llama-3.2-3B-Instruct
+  qwen:
+    hf_id: Qwen/Qwen2.5-3B-Instruct
+    revision: aa8e72537993ba99e69dfaafa59ed015b17504d1
+    local_dir: models/Qwen2.5-3B-Instruct
+  deepseek7b:
+    hf_id: deepseek-ai/deepseek-llm-7b-chat
+    revision: afbda8b347ec881666061fa67447046fc5164ec8
+    local_dir: models/deepseek-llm-7b-chat
+
+decoding:
+  do_sample: false          # greedy; temperature/top-p unused
+  max_new_tokens: 32
+  dtype: bfloat16
+
+prompts:
+  conditions: [baseline, fact_checker, fact_checker_minimal]
+  dir: prompts
+
+paths:
+  raw_responses: results/raw_responses.jsonl
+  summary_dir: results/summary

@@ -1,0 +1,4 @@
+model,correct->correct,correct->incorrect,incorrect->correct,incorrect->incorrect,discordant,exact_mcnemar_p (exploratory)
+llama,113,4,16,34,20,0.0118
+qwen,109,1,8,49,9,0.0391
+deepseek7b,52,2,13,100,15,0.0074

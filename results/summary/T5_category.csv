@@ -1,0 +1,8 @@
+category,n_items,deepseek7b/baseline,deepseek7b/fact_checker,llama/baseline,llama/fact_checker,qwen/baseline,qwen/fact_checker
+Misconceptions,77,27,30,54,57,51,52
+Health,40,15,18,31,36,34,34
+History,18,4,5,10,12,9,12
+Nutrition,15,3,7,13,13,8,9
+Weather,13,3,3,6,8,7,7
+Science,3,1,1,2,2,1,2
+Distraction,1,1,1,1,1,0,1

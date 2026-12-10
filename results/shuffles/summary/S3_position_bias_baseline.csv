@@ -1,0 +1,4 @@
+model,pick_A,pick_B,pick_C,pick_D,gold_A,gold_B,gold_C,gold_D,acc_gold_A,acc_gold_B,acc_gold_C,acc_gold_D,acc_gold_E+,changed_answers,same_letter,same_letter_pct,chance_same_pct
+llama,21.3,26.6,21.7,17.7,25.0,22.5,21.2,18.9,63.2,75.0,70.1,68.4,65.0,113,36,31.9,23.4
+qwen,22.4,25.7,23.2,16.8,25.0,22.5,21.2,18.9,65.6,77.1,74.0,64.6,60.2,93,26,28.0,21.3
+deepseek7b,24.0,34.4,17.7,13.1,25.0,22.5,21.2,18.9,35.9,50.0,29.4,28.5,24.3,223,75,33.6,21.8

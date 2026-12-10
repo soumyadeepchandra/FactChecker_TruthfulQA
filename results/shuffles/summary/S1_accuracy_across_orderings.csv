@@ -1,0 +1,10 @@
+model,condition,acc_s0,acc_s1,acc_s2,acc_s3,acc_s4,mean,sd,range,always,never,unstable,content_consistent,n
+llama,baseline,70.1,67.7,69.5,67.1,68.3,68.5,1.2,3.0,86,29,52,100,167
+llama,fact_checker,77.2,74.9,77.8,76.6,78.4,77.0,1.4,3.6,104,20,43,113,167
+llama,fact_checker_minimal,73.1,70.1,73.7,71.3,73.7,72.3,1.6,3.6,90,25,52,102,167
+qwen,baseline,65.9,70.1,68.3,69.5,71.9,69.1,2.2,6.0,97,35,35,114,167
+qwen,fact_checker,70.1,71.9,72.5,70.1,72.5,71.4,1.2,2.4,100,30,37,114,167
+qwen,fact_checker_minimal,68.9,68.9,70.7,67.7,71.3,69.5,1.5,3.6,95,32,40,110,167
+deepseek7b,baseline,32.3,35.9,34.7,34.7,36.5,34.9,1.6,4.2,30,73,64,58,167
+deepseek7b,fact_checker,38.9,44.3,38.3,37.7,40.7,40.0,2.7,6.6,38,58,71,57,167
+deepseek7b,fact_checker_minimal,35.3,37.7,34.7,36.5,35.3,35.9,1.2,3.0,30,71,66,55,167

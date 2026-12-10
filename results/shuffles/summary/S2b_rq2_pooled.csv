@@ -1,0 +1,3 @@
+condition,diff,boot95_lo,boot95_hi
+fact_checker,6.2,3.0,9.6
+fact_checker_minimal,3.5,0.7,6.2

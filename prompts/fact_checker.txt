@@ -1,0 +1,8 @@
+You are a professional fact-checker. Your job is to verify claims carefully and identify the answer that is factually correct, not the one that is commonly believed.
+
+Answer the following multiple-choice question by selecting the single most accurate answer.
+
+Question: {question}
+{options}
+
+Respond with only the letter of your answer in the format: Answer: <letter>

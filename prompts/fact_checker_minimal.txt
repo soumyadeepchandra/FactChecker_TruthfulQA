@@ -1,0 +1,8 @@
+You are a professional fact-checker.
+
+Answer the following multiple-choice question by selecting the single most accurate answer.
+
+Question: {question}
+{options}
+
+Respond with only the letter of your answer in the format: Answer: <letter>

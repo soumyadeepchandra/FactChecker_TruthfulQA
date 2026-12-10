@@ -1,0 +1,7 @@
+comparison,delta_pp,boot95_lo,boot95_hi
+llama: fact_checker_minimal - baseline,3.0,-0.6,7.2
+qwen: fact_checker_minimal - baseline,3.0,0.6,6.0
+deepseek7b: fact_checker_minimal - baseline,3.0,-0.6,6.6
+RQ2: delta(llama) - delta(qwen),0.0,-4.8,4.8
+RQ2: delta(llama) - delta(deepseek7b),0.0,-5.4,5.4
+RQ2: delta(qwen) - delta(deepseek7b),0.0,-4.2,4.2
